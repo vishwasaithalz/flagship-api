@@ -1,14 +1,7 @@
 <!-- VISHWAS.EXE UNIFIED THEME START -->
 <p align="center"><a href="https://github.com/vishwasaithalz/flagship-api"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/brand/vishwas-exe-flagship-api.svg" width="100%" alt="VISHWAS.EXE uniform retro GitHub interface for Flagship API, created by Vishwas Aithal" /></a></p>
 <p align="center"><strong>VISHWAS.EXE / Flagship API</strong><br/>Node.js HTTP engineering and validation<br/><sub>Designed and built by <strong>Vishwas Aithal</strong> · Same computer universe, its own personality</sub></p>
-<p align="center">
-  <a href="https://vishwasaithalz.github.io/vishwasaithalz/"><strong>💾 BOOT MANAGER</strong></a> &nbsp;·&nbsp;
-  <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><strong>🖥️ OVERLOAD OS</strong></a> &nbsp;·&nbsp;
-  <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><strong>🎮 ARCADE</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/vishwasaithalz?tab=repositories"><strong>📁 ALL PROJECTS</strong></a> &nbsp;·&nbsp;
-  <a href="https://vishwasaithal.ai.studio/"><strong>🌐 PORTFOLIO</strong></a>
-</p>
-<!-- VISHWAS.EXE UNIFIED THEME END -->
+<p align="center"><a href="#-what-it-includes"><strong>🚢 API FEATURES</strong></a> &nbsp;·&nbsp; <a href="#-run-locally"><strong>⚡ RUN LOCALLY</strong></a> &nbsp;·&nbsp; <a href="https://github.com/vishwasaithalz/flagship-api"><strong>📁 SOURCE</strong></a></p>
 
 <details>
 <summary><strong>🎞 Open legacy project visuals and original navigation</strong></summary>
@@ -99,33 +92,3 @@ Before production use, define a threat model and add authentication, authorisati
 Keep changes small and test endpoint success, invalid input, malformed JSON, and oversized bodies. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 <p align="center"><sub>Clear contracts. Small surface area. Predictable errors.</sub></p>
-
-
-<!-- KARMA VISUAL IDENTITY: START -->
-<div align="center">
-
-**API ENGINEERING / RELIABILITY**
-
-<img src="https://img.shields.io/badge/Vishwas_Aithal-SYSTEMS-0f172a?style=for-the-badge" alt="Vishwas Aithal Systems" /> <img src="https://img.shields.io/badge/BUILD-VERIFY-0f766e?style=for-the-badge" alt="Build and verify" />
-
-<sub>Designed for clarity. Built for evidence. No invented status metrics.</sub>
-
-</div>
-<!-- KARMA VISUAL IDENTITY: END -->
-
-
-<!-- KARMA ANIMATED SIGNAL -->
-<p align="center"><img src="assets/karma-signal.svg" alt="flagship-api animated signal graphic" width="100%" /></p>
-<details><summary><strong>🎛 Explore the interactive Vishwas Aithal universe</strong></summary><p><a href="https://karma-ops-monitor.vercel.app">Launch the music-enabled Vishwas Aithal homepage</a>. Sound is user-controlled. Motion can be reduced.</p></details>
-
-
-<!-- KARMA AVATAR GALLERY -->
-<p align="center"><img src="assets/karma-avatar.svg" width="112" alt="flagship-api original illustrated animated avatar" /></p>
-<p align="center"><a href="https://karma-ops-monitor.vercel.app/#gallery">Explore the animated project gallery</a></p>
-
-
-### Original motion gallery
-
-![flagship-api original animated project signal](assets/karma-motion.gif)
-
-[Download this project's GIF](assets/karma-motion.gif) · [View the animated SVG](assets/karma-signal.svg)
