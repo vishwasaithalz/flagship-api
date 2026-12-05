@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
       - name: Set up Python
-        uses: actions/setup-python@a3095557f0d8bb6517e9530376e3fd78f302d9f7 # v6.0.0
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Install renderer
